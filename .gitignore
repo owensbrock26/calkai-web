@@ -36,6 +36,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# Mobile app reference (local only)
+CalkAI copy/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
