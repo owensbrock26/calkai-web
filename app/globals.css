@@ -30,22 +30,6 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0A0C10;
-    --foreground: #F5F6F8;
-    --secondary-text: #BFC6D2;
-    --tertiary-text: #97A0B0;
-    --surface: #161820;
-    --secondary-surface: #1E212B;
-    --border: #3D4250;
-    --border-light: #303542;
-    --primary: #8B95FF;
-    --accent: #10B981;
-    --accent-blue: #339EFF;
-  }
-}
-
 body {
   background: var(--background);
   color: var(--foreground);
@@ -54,4 +38,5 @@ body {
 
 html {
   scroll-behavior: smooth;
+  color-scheme: light;
 }
