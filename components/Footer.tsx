@@ -18,10 +18,10 @@ export default function Footer() {
           </span>
         </div>
         <div className="flex items-center gap-6 text-sm text-secondary-text">
-          <Link href="#" className="hover:text-foreground transition-colors">
+          <Link href="/privacypolicy" className="hover:text-foreground transition-colors">
             Privacy Policy
           </Link>
-          <Link href="#" className="hover:text-foreground transition-colors">
+          <Link href="/terms" className="hover:text-foreground transition-colors">
             Terms of Service
           </Link>
           <Link href="#" className="hover:text-foreground transition-colors">
